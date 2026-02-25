@@ -1,0 +1,9 @@
+Array
+(
+    [user_id] => 2
+    [user_name] => a
+    [user_type] => cliente
+)
+
+
+{"cardNumber":"4444444444444444","month":"03","year":"2030","name":"Gui"}
